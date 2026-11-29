@@ -1,6 +1,6 @@
 {
   "name": "frontui-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Skill package for AI coding agents: tidy, alive, anti-AI-slop web UI/UX plus a frontend security audit.",
   "type": "module",
   "license": "MIT",
