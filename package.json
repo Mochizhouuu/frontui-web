@@ -43,6 +43,15 @@
     "audit": "node skills/frontui-web/scripts/vuln-scan.mjs tests/fixtures/sloppy.html --json",
     "pack:dry": "npm pack --dry-run"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mochizhouuu/frontui-web.git"
+  },
+  "homepage": "https://github.com/Mochizhouuu/frontui-web#readme",
+  "bugs": {
+    "url": "https://github.com/Mochizhouuu/frontui-web/issues"
+  },
+  "author": "Mochizhouuu",
   "dependencies": {},
   "devDependencies": {}
 }
