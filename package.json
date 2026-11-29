@@ -1,0 +1,48 @@
+{
+  "name": "frontui-web",
+  "version": "1.0.0",
+  "description": "Skill package for AI coding agents: tidy, alive, anti-AI-slop web UI/UX plus a frontend security audit.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "frontui-web": "bin/frontui-web.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "agents/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "skill",
+    "opencode",
+    "claude-code",
+    "kiro",
+    "frontend",
+    "ui",
+    "ux",
+    "security",
+    "anti-ai-slop",
+    "accessibility",
+    "design-tokens"
+  ],
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "lint": "node skills/frontui-web/scripts/slop-lint.mjs tests/fixtures/sloppy.html --json",
+    "audit": "node skills/frontui-web/scripts/vuln-scan.mjs tests/fixtures/sloppy.html --json",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

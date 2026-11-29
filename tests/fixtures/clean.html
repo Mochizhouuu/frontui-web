@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clean Fixture</title>
+  <style>
+    :root { --color-bg: #FAF6F1; --color-text: #2B211B; --color-brand: #B4552D; }
+    body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: Georgia, serif; }
+    main { max-width: 65ch; margin: 0 auto; padding: 24px; }
+    button { min-height: 44px; min-width: 44px; border: 1px solid var(--color-brand); background: transparent; color: var(--color-brand); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Built for clarity</h1>
+    <p>Real copy that explains the product without hype.</p>
+    <button type="button" id="out">Continue</button>
+    <p id="status" role="status"></p>
+  </main>
+  <script>
+    document.getElementById('out').addEventListener('click', function () {
+      document.getElementById('status').textContent = 'Saved.';
+    });
+  </script>
+</body>
+</html>

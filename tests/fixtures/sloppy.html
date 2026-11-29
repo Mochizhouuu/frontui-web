@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sloppy Fixture</title>
+  <style>
+    body { background: linear-gradient(135deg, #8b5cf6, #6366f1, #ec4899); color: #fff; font-family: Inter, Roboto, sans-serif; }
+    .card { border-radius: 1rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); padding: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>🚀 Revolutionize your workflow</h1>
+  <p>🔥 Unleash the power of AI! ✨</p>
+  <div class="card">Lorem ipsum dolor sit amet.</div>
+  <div class="card">Same card again.</div>
+  <div class="card">Same card third time.</div>
+  <button onclick="doBad()">Click</button>
+  <script>
+    const user = new URLSearchParams(location.search).get('q');
+    document.getElementById('out').innerHTML = user;
+    fetch('https://api.example.com/data?token=SECRET123456789');
+    localStorage.setItem('auth', 'Bearer abcdefghijklmnop');
+  </script>
+</body>
+</html>

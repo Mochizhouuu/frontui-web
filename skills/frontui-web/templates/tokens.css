@@ -1,0 +1,70 @@
+:root {
+  /* Color tokens - replace with a palette from references/palettes.md */
+  --color-bg: #FAF6F1;
+  --color-surface: #F2E9DF;
+  --color-surface-2: #EDE0D3;
+  --color-border: #E0D2C4;
+  --color-text: #2B211B;
+  --color-text-muted: #6E5B4E;
+  --color-brand: #B4552D;
+  --color-brand-strong: #93411F;
+  --color-accent: #7A8450;
+  --color-success: #2F6B3A;
+  --color-warning: #8A6D00;
+  --color-danger: #A3261E;
+  --color-info: #2C5E8A;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --border-width: 1px;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow-md: 0 4px 12px rgb(0 0 0 / 0.08);
+
+  /* Spacing (4/8 based) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Type */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1.2);
+}
+
+[data-theme="dark"] {
+  --color-bg: #1C1714;
+  --color-surface: #2A221C;
+  --color-surface-2: #352B24;
+  --color-border: #3D332B;
+  --color-text: #F5EDE4;
+  --color-text-muted: #B7A596;
+  --color-brand: #E07A4A;
+  --color-brand-strong: #F09062;
+  --color-accent: #A7B36A;
+  --color-success: #6BCF8A;
+  --color-warning: #E0B400;
+  --color-danger: #F07A6A;
+  --color-info: #6BA3D6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
